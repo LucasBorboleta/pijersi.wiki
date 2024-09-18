@@ -1,6 +1,6 @@
 # Pijersi : learning, playing and making
 
-<img src="https://github.com/LucasBorboleta/pijersi/blob/main/pictures/animations/game-tabletopia/all.gif" width="200" />
+<img src="https://github.com/LucasBorboleta/pijersi/blob/main/pictures/animations/game-tabletopia/all.gif" width="350" />
 
 In the "pijersi" game, two players, White and Black, move their cubes, alone or in dynamic stacks, which either capture each other according to the major roles of "**rock**", "**paper**" and "**scissors**", or are blocked by the minor role of "**wise**". The goal is to reach the **opponent back row**, with at least one major cube.
 
