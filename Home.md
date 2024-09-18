@@ -35,7 +35,7 @@ You can play for free:
 
 ## Making Pijersi 
 
-<img src="./pictures/Pijersi-situation.jpg" width="80%;" />
+<img src="https://github.com/LucasBorboleta/pijersi/blob/main/pictures/Pijersi-situation.jpg" width="350" />
 
 You can craft your own physical game of Pijersi under the copyright conditions mentioned below. 
 
