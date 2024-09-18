@@ -10,7 +10,7 @@ Game kind: cross win condition, stacking and capturing; abstract game
 
 Author: Lucas Borboleta, © 2022, CC-BY-NC-SA
 
-Credit for 3D pictures: [Tabetopia](https://tabletopia.com/games/pijersi)
+Credit for 3D pictures: [Tabletopia](https://tabletopia.com/games/pijersi)
 
 ## Learning Pijersi
 
