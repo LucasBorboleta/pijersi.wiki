@@ -31,7 +31,7 @@ Credit for 3D pictures: [Tabletopia](https://tabletopia.com/games/pijersi)
 You can play for free:
 
 - on Windows desktop, against the artificial intelligence agents (AI) of the application [pijersi-certu](https://github.com/LucasBorboleta/pijersi-certu) ;
-- on the Web platform [Tabetopia](https://tabletopia.com), against on-line players, at [Pijersi](https://tabletopia.com/games/pijersi).
+- on the Web platform [Tabletopia](https://tabletopia.com), against on-line players, at [Pijersi](https://tabletopia.com/games/pijersi).
 
 ## Making Pijersi 
 
