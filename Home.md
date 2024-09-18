@@ -14,7 +14,7 @@ Credit for 3D pictures: [Tabetopia](https://tabletopia.com/games/pijersi)
 
 ## Learning Pijersi
 
- <a href="https://www.youtube.com/@lucasborboleta"><img src="https://github.com/LucasBorboleta/pijersi/blob/main/pictures/Lucas-Borboleta-filigrane.png" width="20" /></a> You can learn the rules :
+ <a href="https://www.youtube.com/@lucasborboleta"><img src="https://github.com/LucasBorboleta/pijersi/blob/main/pictures/Lucas-Borboleta-filigrane.png" width="50" /></a> You can learn the rules :
 
 - by reading the [rulebook](./pijersi-the-rules.md) with animated pictures (ou les [règles du jeu](./pijersi-les-regles.md) en français);
 - by reading the [paper version](./pijersi-the-rules-a4.pdf) (ou la [version papier](./pijersi-les-regles-a4.pdf) en français);
