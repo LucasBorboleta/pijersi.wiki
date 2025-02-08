@@ -4,7 +4,7 @@
 
 In the "pijersi" game, two players, White and Black, move their cubes, alone or in dynamic stacks, which either capture each other according to the major roles of "**rock**", "**paper**" and "**scissors**", or are blocked by the minor role of "**wise**". The goal is to reach the **opponent back row**, with at least one major cube.
 
-This [video](https://youtu.be/6zPLMxOfxHk) (in French) gives an overview in 3 minutes.
+This [video](https://youtu.be/6zPLMxOfxHk) (in French) gives an overview in 3 minutes. This [video](https://youtu.be/y0ukMbIEACo) shows a match of the 2023 tournament using a clock (5 minutes givn to each player).
 
 Number of players: 2 / Minimum age: 8 years / Game duration: 15 to 30 minutes
 
