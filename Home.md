@@ -2,6 +2,12 @@
 
 ![animations/game-tabletopia/all.gif](https://github.com/LucasBorboleta/pijersi/blob/main/pictures/animations/game-tabletopia/all.gif)
 
+🎉 Dive into the universe of Pijersi: the captivating and kinetic strategy game! 🎉
+Playing as White or Black, you engage in a battle of cubes and versatile stacks, with the major roles of Rock, Paper, or Scissors. Your Wise cube blocks the movements, adding a subtle level of strategy. Reach the opposing backline with a major cube to win!
+🌟 Pijersi: Fast to learn, challenging to master🌟
+
+This [video](https://youtu.be/6zPLMxOfxHk) (in French) gives an overview in 3 minutes. This [video](https://youtu.be/y0ukMbIEACo) shows a match of the 2023 tournament using a clock (5 minutes given to each player).
+
 In the "pijersi" game, two players, White and Black, move their cubes, alone or in dynamic stacks, which either capture each other according to the major roles of "**rock**", "**paper**" and "**scissors**", or are blocked by the minor role of "**wise**". The goal is to reach the **opponent back row**, with at least one major cube.
 
 This [video](https://youtu.be/6zPLMxOfxHk) (in French) gives an overview in 3 minutes. This [video](https://youtu.be/y0ukMbIEACo) shows a match of the 2023 tournament using a clock (5 minutes given to each player).
