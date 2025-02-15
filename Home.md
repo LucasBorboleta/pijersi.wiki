@@ -2,7 +2,7 @@
 
 ![animations/game-tabletopia/all.gif](https://github.com/LucasBorboleta/pijersi/blob/main/pictures/animations/game-tabletopia/all.gif)
 
-🎉 Dive into the universe of Pijersi : the captivating and kinetic strategy game! 🎉
+🎉 Dive into the universe of Pijersi: the captivating and kinetic strategy game! 🎉
 
 Playing as White or Black, you engage in a battle of cubes and versatile stacks, with the major roles of Rock, Paper, or Scissors. Your Wise cube blocks the movements, adding a subtle level of strategy. Reach the opposing backline with a major cube to win!
 
